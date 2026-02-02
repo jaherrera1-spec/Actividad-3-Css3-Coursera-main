@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Gilgamesh</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Enlace para saltar al contenido -->
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- Encabezado con navegación -->
+    <header>
+        <h1>Galería de Imágenes</h1>
+        
+        <!-- Navegación principal con Flexbox -->
+        <nav class="nav-flex">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html" class="activo">Galería</a></li>
+                <li><a href="personajes.html">Personajes</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Contenido principal -->
+    <main id="contenido" class="contenedor">
+        <h2>Imágenes de la Mesopotamia Antigua</h2>
+        <p class="intro">Esta galería muestra imágenes relacionadas con la época de Gilgamesh y la antigua Mesopotamia. Todas las imágenes tienen estilos CSS aplicados con el modelo de caja.</p>
+        
+        <!-- Galería con Grid de 3 columnas -->
+        <div class="galeria-grid">
+            <!-- Imagen 1 -->
+            <div class="galeria-item">
+                <img src="images/Estatua antigua mesopotámica.jpg" 
+                     alt="Estatua real mesopotámica" 
+                     class="imagen-galeria">
+                <div class="galeria-info">
+                    <h3>Estatua Real</h3>
+                    <p>Representación de la realeza mesopotámica.</p>
+                </div>
+            </div>
+            
+            <!-- Imagen 2 -->
+            <div class="galeria-item">
+                <img src="images/Tableta cuneiforme.jpg" 
+                     alt="Tableta cuneiforme" 
+                     class="imagen-galeria">
+                <div class="galeria-info">
+                    <h3>Tableta Cuneiforme</h3>
+                    <p>Medio de escritura utilizado en la época.</p>
+                </div>
+            </div>
+            
+            <!-- Imagen 3 -->
+            <div class="galeria-item">
+                <img src="images/Ruinas de Uruk.jpg" 
+                     alt="Ruinas de ciudad antigua" 
+                     class="imagen-galeria">
+                <div class="galeria-info">
+                    <h3>Ruinas de Uruk</h3>
+                    <p>Restos de la ciudad gobernada por Gilgamesh.</p>
+                </div>
+            </div>
+            
+            <!-- Imagen 4 -->
+            <div class="galeria-item">
+                <img src="images/Relieve antiguo.jpg" 
+                     alt="Relieve antiguo" 
+                     class="imagen-galeria">
+                <div class="galeria-info">
+                    <h3>Relieve Mesopotámico</h3>
+                    <p>Arte en relieve mostrando escenas históricas.</p>
+                </div>
+            </div>
+            
+            <!-- Imagen 5 -->
+            <div class="galeria-item">
+                <img src="images/Escritura Detallada.jpg" 
+                     alt="Detalle de escritura" 
+                     class="imagen-galeria">
+                <div class="galeria-info">
+                    <h3>Escritura Detallada</h3>
+                    <p>Detalle de la escritura cuneiforme.</p>
+                </div>
+            </div>
+            
+            <!-- Imagen 6 -->
+            <div class="galeria-item">
+                <img src="images/Representación de guerreros mesopotámicos.jpg" 
+                     alt="Estatuas de guerreros" 
+                     class="imagen-galeria">
+                <div class="galeria-info">
+                    <h3>Guerreros Antiguos</h3>
+                    <p>Representación de guerreros mesopotámicos.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sección adicional con Flexbox -->
+        <section class="destacados">
+            <h2>Imágenes Destacadas</h2>
+            <div class="flex-destacados">
+                <div class="destacado-item">
+                    <img src="images/Artefactos en Museo.jpg" 
+                         alt="Artefactos de museo" 
+                         class="imagen-estilizada">
+                    <p>Artefactos en Museo</p>
+                </div>
+                
+                <div class="destacado-item">
+                    <img src="images/Tableta Antigua.jpg" 
+                         alt="Tableta antigua" 
+                         class="imagen-estilizada">
+                    <p>Tableta Antigua</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-contenido">
+            <p>Proyecto Estudiantil - Curso HTML5 y CSS3</p>
+            <p>Galería de imágenes sobre Gilgamesh</p>
+            <p class="fecha">2026</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes - Gilgamesh</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Enlace para saltar al contenido -->
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- Encabezado con navegación -->
+    <header>
+        <h1>Personajes Principales</h1>
+        
+        <!-- Navegación principal con Flexbox -->
+        <nav class="nav-flex">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="personajes.html" class="activo">Personajes</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Contenido principal -->
+    <main id="contenido" class="contenedor">
+        <h2>Los Personajes de la Epopeya</h2>
+        <p class="intro">Conoce a los personajes principales que dan vida a esta antigua historia.</p>
+        
+        <!-- Sección de personajes con Grid -->
+        <div class="personajes-grid">
+            <!-- Personaje 1 -->
+            <article class="personaje-card">
+                <div class="personaje-imagen">
+                    <img src="images/Gilgamesh.jpg" 
+                         alt="Gilgamesh" 
+                         class="imagen-estilizada">
+                </div>
+                <div class="personaje-info">
+                    <h3>Gilgamesh</h3>
+                    <p><strong>Rey de Uruk</strong></p>
+                    <p>El protagonista de la historia. Es dos tercios dios y un tercio humano. Inicialmente es un tirano, pero tras la muerte de su amigo Enkidu, busca el significado de la vida y la inmortalidad.</p>
+                </div>
+            </article>
+            
+            <!-- Personaje 2 -->
+            <article class="personaje-card">
+                <div class="personaje-imagen">
+                    <img src="images/Enkidu.jpg" 
+                         alt="Enkidu" 
+                         class="imagen-estilizada">
+                </div>
+                <div class="personaje-info">
+                    <h3>Enkidu</h3>
+                    <p><strong>El Amigo Salvaje</strong></p>
+                    <p>Creado por los dioses para ser el igual de Gilgamesh. Comienza como un hombre salvaje que vive con los animales, pero es civilizado y se convierte en el mejor amigo de Gilgamesh.</p>
+                </div>
+            </article>
+            
+            <!-- Personaje 3 -->
+            <article class="personaje-card">
+                <div class="personaje-imagen">
+                    <img src="images/Shamhat.jpg" 
+                         alt="Shamhat" 
+                         class="imagen-estilizada">
+                </div>
+                <div class="personaje-info">
+                    <h3>Shamhat</h3>
+                    <p><strong>La Cortesana</strong></p>
+                    <p>Una sacerdotisa del templo que civiliza a Enkidu enseñándole las formas humanas. Juega un papel crucial en la transformación de Enkidu de salvaje a civilizado.</p>
+                </div>
+            </article>
+            
+            <!-- Personaje 4 -->
+            <article class="personaje-card">
+                <div class="personaje-imagen">
+                    <img src="images/Utnapishtim.jpg" 
+                         alt="Utnapishtim" 
+                         class="imagen-estilizada">
+                </div>
+                <div class="personaje-info">
+                    <h3>Utnapishtim</h3>
+                    <p><strong>El Inmortal</strong></p>
+                    <p>Un hombre al que los dioses concedieron la inmortalidad tras sobrevivir al Gran Diluvio. Gilgamesh lo busca para aprender el secreto de la vida eterna.</p>
+                </div>
+            </article>
+        </div>
+        
+        <!-- Lista de personajes secundarios usando nth-child -->
+        <section class="personajes-secundarios">
+            <h2>Personajes Secundarios</h2>
+            <ul class="lista-personajes">
+                <li><strong>Humbaba:</strong> El guardián del Bosque de los Cedros</li>
+                <li><strong>Ishtar:</strong> Diosa del amor y la guerra</li>
+                <li><strong>Shamash:</strong> Dios del sol, protector de Gilgamesh</li>
+                <li><strong>Anu:</strong> Dios del cielo, padre de los dioses</li>
+                <li><strong>Enlil:</strong> Dios del viento y las tormentas</li>
+            </ul>
+        </section>
+        
+        <!-- Tabla de comparación -->
+        <section class="comparacion">
+            <h2>Comparación de Personajes</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Personaje</th>
+                        <th>Rol</th>
+                        <th>Origen</th>
+                        <th>Destino</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Gilgamesh</td>
+                        <td>Protagonista/Héroe</td>
+                        <td>Rey de Uruk</td>
+                        <td>Acepta su mortalidad</td>
+                    </tr>
+                    <tr>
+                        <td>Enkidu</td>
+                        <td>Compañero/Antítesis</td>
+                        <td>Creado por los dioses</td>
+                        <td>Muere por ofender a los dioses</td>
+                    </tr>
+                    <tr>
+                        <td>Utnapishtim</td>
+                        <td>Guía/Sabio</td>
+                        <td>Superviviente del diluvio</td>
+                        <td>Vive eternamente</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-contenido">
+            <p>Proyecto Estudiantil - Curso HTML5 y CSS3</p>
+            <p>Personajes de la Epopeya de Gilgamesh</p>
+            <p class="fecha">2026</p>
+        </div>
+    </footer>
+</body>
+</html>

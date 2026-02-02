@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gilgamesh - Página Principal</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Enlace para saltar al contenido -->
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- Encabezado con navegación -->
+    <header>
+        <h1>La Epopeya de Gilgamesh</h1>
+        
+        <!-- Navegación principal con Flexbox -->
+        <nav class="nav-flex">
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="personajes.html">Personajes</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Contenido principal -->
+    <main id="contenido" class="contenedor">
+        <!-- Sección con Grid -->
+        <section class="grid-seccion">
+            <h2>Bienvenido a la historia de Gilgamesh</h2>
+            
+            <div class="grid-container">
+                <div class="grid-item">
+                    <h3>La Primera Epopeya</h3>
+                    <p>La Epopeya de Gilgamesh es considerada la obra literaria más antigua de la humanidad, escrita en tablillas de arcilla hace más de 4,000 años.</p>
+                </div>
+                
+                <div class="grid-item">
+                    <h3>El Rey de Uruk</h3>
+                    <p>Gilgamesh fue un rey de la ciudad sumeria de Uruk que gobernó alrededor del año 2800 a.C. Según la epopeya, era dos tercios dios y un tercio humano.</p>
+                </div>
+                
+                <div class="grid-item">
+                    <h3>La Búsqueda</h3>
+                    <p>La historia narra la búsqueda de Gilgamesh por la inmortalidad tras la muerte de su amigo Enkidu, un viaje que lo lleva a enfrentar sus miedos más profundos.</p>
+                </div>
+                
+                <div class="grid-item">
+                    <h3>Legado Cultural</h3>
+                    <p>Esta epopeya influenció muchas historias posteriores, incluyendo partes de la Biblia y mitologías griegas.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección con imagen y texto -->
+        <section class="hero">
+            <div class="hero-contenido">
+                <div class="hero-texto">
+                    <h2>Descubre la Historia</h2>
+                    <p>Explora la fascinante historia del primer héroe de la literatura mundial. Desde su amistad con Enkidu hasta su búsqueda del secreto de la vida eterna.</p>
+                    <a href="galeria.html" class="boton">Ver Galería</a>
+                </div>
+                <div class="hero-imagen">
+                    <!-- Imagen con estilos de modelo de caja -->
+                    <img src="images/Estatua antigua mesopotámica.jpg" 
+                         alt="Estatua antigua mesopotámica" 
+                         class="imagen-estilizada">
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección con imágenes usando Flexbox -->
+        <section class="imagenes-seccion">
+            <h2>Imágenes Relacionadas</h2>
+            <div class="flex-imagenes">
+                <div class="imagen-item">
+                    <img src="images/Tableta cuneiforme.jpg" 
+                         alt="Tableta cuneiforme" 
+                         class="imagen-estilizada">
+                    <p>Tableta cuneiforme</p>
+                </div>
+                
+                <div class="imagen-item">
+                    <img src="images/Ruinas de Uruk.jpg" 
+                         alt="Ruinas antiguas" 
+                         class="imagen-estilizada">
+                    <p>Ruinas de Uruk</p>
+                </div>
+                
+                <div class="imagen-item">
+                    <img src="images/Estatuas mesopotámicas.jpg" 
+                         alt="Estatuas antiguas" 
+                         class="imagen-estilizada">
+                    <p>Estatuas mesopotámicas</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-contenido">
+            <p>Proyecto Estudiantil - Curso HTML5 y CSS3</p>
+            <p>Basado en la Epopeya de Gilgamesh</p>
+            <p class="fecha">2026</p>
+        </div>
+    </footer>
+</body>
+</html>

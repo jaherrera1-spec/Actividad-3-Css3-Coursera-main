@@ -1,0 +1,580 @@
+/* ===== ESTILOS BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== ENLACE "SALTAR AL CONTENIDO" ===== */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #8B4513;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 10px;
+    outline: 2px solid #D2691E;
+}
+
+/* ===== HEADER Y NAVEGACIÓN ===== */
+header {
+    background-color: #8B4513;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+    font-size: 2.2rem;
+}
+
+/* NAVEGACIÓN CON FLEXBOX */
+.nav-flex ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-flex a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* EFECTO HOVER PARA NAVEGACIÓN */
+.nav-flex a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.nav-flex .activo {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-weight: bold;
+}
+
+/* ===== ESTILOS PARA IMÁGENES (MODELO DE CAJA) ===== */
+.imagen-estilizada {
+    width: 100%;
+    height: auto;
+    display: block;
+    
+    /* Propiedades del modelo de caja */
+    border: 3px solid #D2B48C;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: white;
+    
+    /* Transición para hover */
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover para imágenes */
+.imagen-estilizada:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-color: #8B4513;
+}
+
+/* ===== GALERÍA CON IMÁGENES DEL MISMO TAMAÑO ===== */
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 992px) {
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.galeria-item {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Asegura que todos los items tengan la misma altura */
+}
+
+.galeria-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* CONTENEDOR DE IMAGEN CON ALTURA FIJA */
+.galeria-imagen-contenedor {
+    width: 100%;
+    height: 250px; /* ALTURA FIJA PARA TODAS LAS IMÁGENES */
+    overflow: hidden;
+    position: relative;
+    border-bottom: 2px solid #D2B48C;
+}
+
+/* IMAGENES DE GALERÍA - MISMO TAMAÑO */
+.imagen-galeria {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* MANTIENE PROPORCIONES Y RELLENA EL ESPACIO */
+    display: block;
+    transition: transform 0.5s ease;
+    
+    /* Propiedades del modelo de caja */
+    border: none; /* Sin borde en el contenedor */
+    padding: 0; /* Sin padding en el contenedor */
+    border-radius: 0; /* Sin border-radius en el contenedor */
+}
+
+.imagen-galeria:hover {
+    transform: scale(1.05); /* Efecto zoom al hacer hover */
+}
+
+.galeria-info {
+    padding: 20px;
+    flex-grow: 1; /* Hace que el info ocupe el espacio restante */
+    display: flex;
+    flex-direction: column;
+}
+
+.galeria-info h3 {
+    color: #8B4513;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    min-height: 40px; /* Altura mínima para títulos */
+}
+
+.galeria-info p {
+    color: #666;
+    line-height: 1.5;
+    flex-grow: 1; /* Hace que el párrafo ocupe espacio disponible */
+}
+
+/* ===== SECCIÓN DESTACADOS CON FLEXBOX ===== */
+.destacados {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.destacados h2 {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.flex-destacados {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.destacado-item {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+/* CONTENEDOR PARA IMÁGENES DESTACADAS */
+.destacado-imagen-contenedor {
+    width: 100%;
+    height: 200px; /* ALTURA FIJA */
+    overflow: hidden;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.destacado-item .imagen-estilizada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid #D2B48C;
+    padding: 0; /* Sin padding en el contenedor */
+}
+
+.destacado-item p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #8B4513;
+    font-size: 1.1rem;
+}
+
+/* ===== GRID PARA SECCIONES ===== */
+.grid-seccion {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.grid-seccion h2 {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+/* CONTENEDOR GRID DE 2 COLUMNAS */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.grid-item {
+    padding: 20px;
+    background-color: #FFF8E7;
+    border-radius: 8px;
+    border-left: 4px solid #D2B48C;
+}
+
+.grid-item h3 {
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.hero-contenido {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .hero-contenido {
+        flex-direction: column;
+    }
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.hero-texto h2 {
+    color: #8B4513;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.hero-imagen {
+    flex: 1;
+}
+
+/* CONTENEDOR PARA IMAGEN HERO */
+.hero-imagen-contenedor {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.hero .imagen-estilizada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #8B4513;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #A0522D;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+}
+
+/* ===== SECCIÓN CON FLEXBOX ===== */
+.imagenes-seccion {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.imagenes-seccion h2 {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.flex-imagenes {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.imagen-item {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+/* CONTENEDOR PARA IMÁGENES EN FLEX */
+.imagen-item-contenedor {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.imagen-item .imagen-estilizada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.imagen-item p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #8B4513;
+    font-size: 1.1rem;
+}
+
+/* ===== PÁGINA DE PERSONAJES ===== */
+.personajes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+    .personajes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.personaje-card {
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-height: 250px; /* Altura mínima para consistencia */
+}
+
+@media (max-width: 600px) {
+    .personaje-card {
+        flex-direction: column;
+    }
+}
+
+.personaje-imagen {
+    flex: 1;
+    min-width: 150px;
+}
+
+/* CONTENEDOR PARA IMÁGENES DE PERSONAJES */
+.personaje-imagen-contenedor {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    overflow: hidden;
+}
+
+.personaje-card .imagen-estilizada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.personaje-info {
+    flex: 2;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.personaje-info h3 {
+    color: #8B4513;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.personaje-info p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* LISTA DE PERSONAJES SECUNDARIOS CON NTH-CHILD */
+.personajes-secundarios {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.personajes-secundarios h2 {
+    color: #8B4513;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.lista-personajes {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.lista-personajes li {
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+/* APLICANDO NTH-CHILD PARA COLORES ALTERNOS */
+.lista-personajes li:nth-child(odd) {
+    background-color: #FFF8E7;
+}
+
+.lista-personajes li:nth-child(even) {
+    background-color: #F5F0E6;
+}
+
+/* TABLA DE COMPARACIÓN */
+.comparacion {
+    margin-top: 40px;
+    overflow-x: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.comparacion h2 {
+    color: #8B4513;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #8B4513;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #FFF8E7;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.footer-contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-contenido p {
+    margin-bottom: 10px;
+}
+
+.fecha {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.galeria-item, .personaje-card, .grid-item {
+    animation: fadeIn 0.5s ease-out;
+}
